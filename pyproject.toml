@@ -1,6 +1,6 @@
 [project]
 name = "pc_growth_skills"
-version = "0.1.0"
+version = "1.0.0"
 description = "PyCentric minimal-dependency white-room subsystem: pc_growth_skills"
 requires-python = ">=3.12"
 dependencies = []

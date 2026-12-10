@@ -50,16 +50,17 @@ def validate_skill_data(data: dict[str, Any]) -> bool:
     if not all(key in data for key in required_keys):
         return False
 
-    if not isinstance(data["name"], str) or not data["name"].strip():
+    name = data["name"]
+    level = data["level"]
+    category = data["category"]
+
+    if not isinstance(name, str) or not name.strip():
         return False
 
-    if not isinstance(data["level"], int) or not (1 <= data["level"] <= 10):
+    if not isinstance(level, int) or not (1 <= level <= 10):
         return False
 
-    if not isinstance(data["category"], str) or not data["category"].strip():
-        return False
-
-    return True
+    return bool(isinstance(category, str) and category.strip())
 
 
 @dataclass
